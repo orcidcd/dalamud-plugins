@@ -1,20 +1,16 @@
-zhouhuichen741的个人Dalamud插件仓库(CN)
+orcidcd 的个人 Dalamud 插件仓库
 
 # 使用教程
-![image](https://raw.githubusercontent.com/zhouhuichen741/dalamud-plugins/master/README.jpg)
+![image](https://raw.githubusercontent.com/orcidcd/dalamud-plugins/master/README.jpg)
 
-首先打开游戏中的Dalamud设置菜单, 在聊天框中输入 `/xlsettings` ,然后点击底部设置按钮.
+首先打开游戏中的 Dalamud 设置菜单，在聊天框中输入 `/xlsettings`，然后点击底部设置按钮。
 
-然后跟随图片:
-1. 点击“测试版”选项卡.
-2. 粘贴 `https://raw.githubusercontent.com/zhouhuichen741/dalamud-plugins/master/repo.json` 在“自定义插件仓库”下面的空框中(最后一个框旁边总是有一个+).
-3. 点击+按钮.
-4. 点击“保存并关闭”按钮.
+然后跟随图片：
+1. 点击“测试版”选项卡。
+2. 粘贴 `https://raw.githubusercontent.com/orcidcd/dalamud-plugins/master/repo.json` 到“自定义插件仓库”下面的空框中（最后一个框旁边总是有一个 +）。
+3. 点击 + 按钮。
+4. 点击“保存并关闭”按钮。
 
-现在这些插件会出现在插件安装程序中，可以在聊天框中输入 `/xlplugins` 来查看安装.
+现在插件会出现在插件安装程序中，可以在聊天框中输入 `/xlplugins` 查看安装。
 
-# Update Log
-国服7.5  .Net10 API15 已全部更新.
-
-# 支持我
-爱发电：`https://afdian.com/a/tynia`
+署名：orcidcd
